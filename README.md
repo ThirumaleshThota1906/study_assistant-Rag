@@ -1,4 +1,4 @@
-# study_assistant-Rag
+
 # study_assistant-RAG
 # 🎓 Smart Student Study Assistant
 
